@@ -26,6 +26,12 @@ To build just the UI (compile .ui, .qrc files), run this in the project root dir
 
 `aab build ui`
 
+# Releasing
+Use the "create release" GitHub action. It...
+- creates a "Bump version to " commit with the version you declared when starting the action
+- creates a new tag
+- builds .ankiaddon file and uploads it as a release to GitHub
+
 # File structure
 ## addon.json
 - used by aab, will not be present in a build (values from here are used to create the manifest.json file which will be in the build)
