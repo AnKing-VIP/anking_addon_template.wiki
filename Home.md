@@ -20,6 +20,8 @@ aab...
 - packages everything into .ankiaddon file (result will be in build/)
 
 # Building Ui
+To build just the UI (compile .ui, .qrc files), run this:
+
 `pip install -r requirements.txt`
 
 `aab build ui`
