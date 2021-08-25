@@ -3,7 +3,12 @@ Building is done using [aab](https://github.com/glutanimate/anki-addon-builder) 
 
 `pip install -r requirements.txt`
 
-`aab build`
+
+`aab build -d ankiweb`
+
+or
+
+`aab build -d local`
 
 aab...
 - cleans the build (deletes all files that were not commited from the build)
@@ -13,6 +18,11 @@ aab...
     - you can declare values in addon.json which will be copied into the manifest.json (for example min and max compatible anki versions (see https://github.com/glutanimate/anki-addon-builder/blob/main/aab/schema.json for a reference)
 - builds ui and resource files (resulting .py files are put into src/*/gui/forms/anki21 and src/*/gui/resources/anki21 respectively)
 - packages everything into .ankiaddon file (result will be in build/)
+
+# Building Ui
+`pip install -r requirements.txt`
+
+`aab build ui`
 
 # File structure
 ## addon.json
