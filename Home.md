@@ -50,7 +50,7 @@ contains qt resource files (.qrc), for the icons in the options menu (see above)
 ## src/*/gui
 ### options.py
 - defines the Anking menu and options dialog
-- uses AnkingOptions class from anking_options.py which sets up the anking menu and openWeb actions for the link icons 
+- uses AnkingOptions class from anking_options.py which sets up the anking menu and openWeb actions for the link icons and provides buttons for saving, cancelling and resetting to default settings
 
 ## src/*/libaddon ([link](https://github.com/glutanimate/anki-libaddon))
 this is an Anki add-on development package by Glutanimate
