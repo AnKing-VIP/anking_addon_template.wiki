@@ -54,6 +54,7 @@ contains qt resource files (.qrc), for the icons in the options menu (see above)
 
 ## src/*/libaddon ([link](https://github.com/glutanimate/anki-libaddon))
 this is an Anki add-on development package by Glutanimate
+
 it is currently only used for the options menu and config
 
 libaddon...
